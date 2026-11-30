@@ -1,0 +1,4 @@
+*.plain
+*.tmp
+.DS_Store
+.env
